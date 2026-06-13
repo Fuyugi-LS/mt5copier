@@ -55,9 +55,9 @@ terminal=C:\Program Files\MetaTrader 5\terminal64.exe</code></pre>
 <h3>Expected Output</h3>
 <p>The script will generate three <code>.parquet</code> files in the working directory (timestamped to the date of execution):</p>
 <ul>
-  <li><code>XAUUSD_M15_15Y_2026_06_14T00_00_00+03.parquet</code></li>
-  <li><code>XAUUSD_H1_15Y_2026_06_14T00_00_00+03.parquet</code></li>
-  <li><code>XAUUSD_D1_15Y_2026_06_14T00_00_00+03.parquet</code></li>
+  <li><code>XAUUSD_M15_15Y_2026_06_14.parquet</code></li>
+  <li><code>XAUUSD_H1_15Y_2026_06_14.parquet</code></li>
+  <li><code>XAUUSD_D1_15Y_2026_06_14.parquet</code></li>
 </ul>
 
 <h2>License</h2>
